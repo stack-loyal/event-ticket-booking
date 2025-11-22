@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>faiz-tick - Book Your Spot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="img/raffle-ticket-blue-removebg-preview.png" type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">faiz-tick</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#featured">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="btn" id="login-open-btn">Login</button></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 data-aos="zoom-in" data-aos-duration="1000">Book Your Spot for the Hottest Events!</h1>
+                <p data-aos="fade-up" data-aos-duration="2000">Concerts, festivals, sports, and more. Find your next experience.</p>
+                <a data-aos="fade-up" data-aos-duration="3000" href="#events" class="btn btn-primary">Get Tickets</a>
+            </div>
+        </section>
+
+        <section class="countdown-section">
+            <h2>Next Major Event Starts In:</h2>
+            <div id="countdown-timer">
+
+                <div class="timer-unit">
+                    <span id="days">00</span>
+                    <label>Days</label>
+                </div>
+
+                <div class="timer-unit">
+                    <span id="hours">00</span>
+                    <label>Hours</label>
+                </div>
+
+                <div class="timer-unit">
+                    <span id="minutes">00</span>
+                    <label>Minutes</label>
+                </div>
+
+                <div class="timer-unit">
+                    <span id="seconds">00</span>
+                    <label>Seconds</label>
+                </div>
+            </div>
+        </section>
+
+        <section class="events" id="events">
+
+            <div class="container">
+
+                <h2>Upcoming Events</h2>
+                
+                <div class="filter-bar">
+                    <input type="text" id="event-search" placeholder="Search for events...">
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="concert">Concerts</button>
+                        <button class="filter-btn" data-filter="sports">Sports</button>
+                        <button class="filter-btn" data-filter="festival">Festivals</button>
+
+                    </div>
+                </div>
+
+                <div class="event-grid">
+
+                    <div class="event-card" data-category="concert" data-title="Best of Worship 14" data-aos="fade-up" data-aos-duration="3000">
+                        <img src="img/event-1.jpg" alt="Event Image">
+                        <div class="card-content">
+                            <h3>Best of Worship 14</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Nov 28, 2025</p>
+                            <p><i class="fa-solid fa-location-dot"></i>  National Stadium, Surulere, Lagos</p>
+                            <p class="price">$50</p>
+                            <button class="btn btn-secondary book-now-btn">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card" data-category="sports" data-title="The Social Tribe Series: Barracuda Beach Experience" data-aos="fade-up" data-aos-duration="3000">
+                        <img src="img/event-2.jpg" alt="Event Image">
+                        <div class="card-content">
+                            <h3>The Social Tribe Series: Barracuda Beach Experience</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Nov 22, 2025</p>
+                            <p><i class="fa-solid fa-location-dot"></i> 1 Comfort Close, Lagos, Nigeria</p>
+                            <p class="price">$10</p>
+                            <button class="btn btn-secondary book-now-btn">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card" data-category="festival" data-title="LAGOS: The Diaspora Leadership Forum: Bridging Nigeria & Black America" data-aos="fade-up" data-aos-duration="3000">
+                        <img src="img/event-3.jpg" alt="Event Image">
+                        <div class="card-content">
+                            <h3>LAGOS: The Diaspora Leadership Forum: Bridging Nigeria & Black America</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Dec 11, 2025</p>
+                            <p><i class="fa-solid fa-location-dot"></i> TBA, Lagos, Nigeria</p>
+                            <p class="price">$50</p>
+                            <button class="btn btn-secondary book-now-btn">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card" data-category="concert" data-title="ART MEETS FASHION LAGOS" data-aos="fade-up" data-aos-duration="3000">
+                        <img src="img/events-5.jpg" alt="Event Image">
+                        <div class="card-content">
+                            <h3>ART MEETS FASHION LAGOS</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Dec 17, 2025</p>
+                            <p><i class="fa-solid fa-location-dot"></i>Lagos Continental Hotel 52a Kofo Abayomi Street, Lagos, Nigeria</p>
+                            <p class="price">$50</p>
+                            <button class="btn btn-secondary book-now-btn">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="event-card" data-category="concert" data-title="Prostate Cancer Awareness Program" data-aos="fade-up" data-aos-duration="3000">
+
+                        <img src="img/event-6.jpg" alt="Event Image">
+
+                        <div class="card-content">
+                            <h3>Prostate Cancer Awareness Program</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Nov 28, 2025</p>
+                            <p><i class="fa-solid fa-location-dot"></i> KICC Prayerdome, 13 Oki Lane, Lagos, Nigeria</p>
+                            <p class="price">free</p>
+                            <button class="btn btn-secondary book-now-btn">Book Now</button>
+
+                        </div>
+                    </div>
+
+                    <div class="event-card" data-category="concert" data-title="Zenith tech-fair 5.0" data-aos="fade-up" data-aos-duration="3000">
+
+                        <img src="img/zenith-tech-fair.jpg" alt="Event Image">
+
+                        <div class="card-content">
+                            <h3>Zenith tech-fair 5.0</h3>
+                            <p><i class="fa-regular fa-calendar"></i>Nov 20, 2025</p>
+                            <p><i class="fa-solid fa-location-dot"></i> Eko hotel</p>
+                            <p class="price">free</p>
+                            <button class="btn btn-secondary book-now-btn">Book Now</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="featured" id="featured">
+            <h2>Featured Events</h2>
+            <div class="carousel-container">
+                <div class="carousel-slide">
+                    <div class="carousel-item"><img src="img/hackathon.png" alt=""></div>
+                    <div class="carousel-item"><img src="img/Ilorin-hackathon.jpg" alt=""></div>
+                    <div class="carousel-item"><img src="img/ffaa.png" alt=""></div>
+                </div>
+                <button class="carousel-btn prev" id="featured-prev">&lt;</button>
+                <button class="carousel-btn next" id="featured-next">&gt;</button>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-carousel">
+                <div class="testimonial-slide">
+                    <div class="testimonial">
+                        <p>"Booking was so easy! I got my tickets for the concert in minutes. Highly recommend."</p>
+                        <h4>- Ola Oladeji.</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"The filter feature helped me find a last-minute sports game. The all-in pricing is a huge plus!"</p>
+                        <h4>- Olamide F.</h4>
+                    </div>
+                    <div class="testimonial">
+                        <p>"I love EventTick! Used it for the Summer Food Fair and it was a seamless experience."</p>
+                        <h4>- Faiz.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="contact-content">
+
+                    <div class="contact-form">
+
+                        <form id="contact-form">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                            <input type="email" name="email" placeholder="Your Email" required>
+                            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+
+                    </div>
+
+                    <div class="contact-map">
+                        <img src="img/contact-us-page.webp" alt="contact">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+
+            <div class="container footer-content">
+                <div class="footer-col">
+                    <h4>About EventTick</h4>
+                    <p>Your one-stop shop for all the best events in town. Book tickets seamlessly.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1BeWyVCBjG/"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href=""><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/_i_am_faiz__?igsh=MXc5aTY5dTZlc3Vhcg=="><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#featured">Categories</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest updates.</p>
+                    <form id="newsletter-form">
+                        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+
+                <div class="footer-col">
+
+                    <h4>We Accept</h4>
+
+                    <div class="payment-icons">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 faiz-tech. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <a href="#home" class="back-to-top" id="back-to-top-btn" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="login-close-btn">&times;</span>
+            
+            <h2>Login</h2>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+
+                <button type="submit" class="btn">Login</button>
+                <p class="modal-switch">Don't have an account? <a>Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="booking-close-btn">&times;</span>
+            <h2 id="booking-event-title">Book Tickets</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticket-type">Ticket Type</label>
+
+                    <select id="ticket-type">
+
+                        <option value="50" data-price="50">Regular ($50)</option>
+                        <option value="100" data-price="100">VIP ($100)</option>
+                        <option value="500" data-price="500">VVIP ($500)</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" value="1" min="1" max="10">
+                </div>
+
+                <div class="total-price">
+                    <h3>Total: <span id="total-price">$50</span></h3>
+                </div>
+
+                <button type="submit" class="btn">Confirm Booking</button>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
